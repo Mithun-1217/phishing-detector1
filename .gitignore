@@ -1,0 +1,10 @@
+venv/
+.wdm/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+data/phishing/
+data/legitimate/
+screenshots/
+results/live_demo/

@@ -1,0 +1,15 @@
+selenium
+opencv-python
+beautifulsoup4
+lxml
+scikit-learn
+pandas
+numpy
+pytesseract
+webdriver-manager
+xgboost
+matplotlib
+seaborn
+jupyter
+requests
+pillow

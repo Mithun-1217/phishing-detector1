@@ -1,0 +1,3 @@
+Technique,TPR (%),TNR (%),Accuracy (%)
+Base paper (Tan et al. 2023),99.4,97.8,98.6
+Our model (XGBoost),96.85,91.3,94.52

@@ -1,0 +1,246 @@
+{
+  "total_misclassified": 12,
+  "categories": {
+    "No logo candidate detected (empty/SVG/CSS background)": 11,
+    "Keyword-domain overlap (generic/brand keyword present in URL)": 2,
+    "Borderline visual + textual feature combination": 1
+  },
+  "samples": [
+    {
+      "site_id": "legit_site_0328",
+      "actual": "Legitimate",
+      "predicted": "Phishing",
+      "url": "https://cloudflareinsights.com",
+      "domain": "cloudflareinsights.com",
+      "tier": "DS1_top1000",
+      "has_logo": 0,
+      "keywords": [
+        "cloudflare",
+        "web",
+        "analytics",
+        "learn"
+      ],
+      "ocr_text": "",
+      "keyword_url_match": 0.25,
+      "screenshot_path": "screenshots/legit_site_0328.png",
+      "failure_category": "No logo candidate detected (empty/SVG/CSS background)"
+    },
+    {
+      "site_id": "phish_site_0127",
+      "actual": "Phishing",
+      "predicted": "Legitimate",
+      "url": "https://kaistudio.ru/guide/kaiassist/",
+      "domain": "kaistudio.ru",
+      "tier": "phishing",
+      "has_logo": 0,
+      "keywords": [
+        "kaiassist",
+        "shizuku",
+        "originos",
+        "gemini",
+        "google"
+      ],
+      "ocr_text": "",
+      "keyword_url_match": 0.0,
+      "screenshot_path": "screenshots/phish_site_0127.png",
+      "failure_category": "No logo candidate detected (empty/SVG/CSS background)"
+    },
+    {
+      "site_id": "legit_site_0816",
+      "actual": "Legitimate",
+      "predicted": "Phishing",
+      "url": "https://claudeusercontent.com",
+      "domain": "claudeusercontent.com",
+      "tier": "DS1_1001_2500",
+      "has_logo": 0,
+      "keywords": [
+        "claude",
+        "anthropic",
+        "code",
+        "enterprise",
+        "overview"
+      ],
+      "ocr_text": "",
+      "keyword_url_match": 0.2,
+      "screenshot_path": "screenshots/legit_site_0816.png",
+      "failure_category": "No logo candidate detected (empty/SVG/CSS background)"
+    },
+    {
+      "site_id": "phish_site_4457",
+      "actual": "Phishing",
+      "predicted": "Legitimate",
+      "url": "https://argocts.com",
+      "domain": "argocts.com",
+      "tier": "phishing",
+      "has_logo": 0,
+      "keywords": [
+        "services",
+        "business",
+        "cybersecurity",
+        "argocts",
+        "technology"
+      ],
+      "ocr_text": "",
+      "keyword_url_match": 0.2,
+      "screenshot_path": "screenshots/phish_site_4457.png",
+      "failure_category": "No logo candidate detected (empty/SVG/CSS background); Keyword-domain overlap (generic/brand keyword present in URL)"
+    },
+    {
+      "site_id": "legit_site_0890",
+      "actual": "Legitimate",
+      "predicted": "Phishing",
+      "url": "https://mercadolibre.com.mx",
+      "domain": "mercadolibre.com.mx",
+      "tier": "DS1_1001_2500",
+      "has_logo": 0,
+      "keywords": [
+        "mercado",
+        "libre",
+        "para",
+        "cuenta",
+        "trace"
+      ],
+      "ocr_text": "",
+      "keyword_url_match": 0.4,
+      "screenshot_path": "screenshots/legit_site_0890.png",
+      "failure_category": "No logo candidate detected (empty/SVG/CSS background)"
+    },
+    {
+      "site_id": "phish_site_3971",
+      "actual": "Phishing",
+      "predicted": "Legitimate",
+      "url": "https://netflixzap.com",
+      "domain": "netflixzap.com",
+      "tier": "phishing",
+      "has_logo": 0,
+      "keywords": [
+        "netflixzap",
+        "atendimento",
+        "whatsapp"
+      ],
+      "ocr_text": "",
+      "keyword_url_match": 0.333,
+      "screenshot_path": "screenshots/phish_site_3971.png",
+      "failure_category": "No logo candidate detected (empty/SVG/CSS background); Keyword-domain overlap (generic/brand keyword present in URL)"
+    },
+    {
+      "site_id": "legit_site_0047",
+      "actual": "Legitimate",
+      "predicted": "Phishing",
+      "url": "https://bing.com",
+      "domain": "bing.com",
+      "tier": "DS1_top1000",
+      "has_logo": 0,
+      "keywords": [
+        "microsoft",
+        "bing",
+        "videos",
+        "maps",
+        "news"
+      ],
+      "ocr_text": "",
+      "keyword_url_match": 0.2,
+      "screenshot_path": "screenshots/legit_site_0047.png",
+      "failure_category": "No logo candidate detected (empty/SVG/CSS background)"
+    },
+    {
+      "site_id": "legit_site_0533",
+      "actual": "Legitimate",
+      "predicted": "Phishing",
+      "url": "https://openlibrary.org",
+      "domain": "openlibrary.org",
+      "tier": "DS2_5000_6000",
+      "has_logo": 1,
+      "keywords": [
+        "library",
+        "book",
+        "books",
+        "lists",
+        "collections"
+      ],
+      "ocr_text": "\u00bb Internet Archive logo",
+      "keyword_url_match": 0.2,
+      "screenshot_path": "screenshots/legit_site_0533.png",
+      "failure_category": "Borderline visual + textual feature combination"
+    },
+    {
+      "site_id": "legit_site_0166",
+      "actual": "Legitimate",
+      "predicted": "Phishing",
+      "url": "https://creativecommons.org",
+      "domain": "creativecommons.org",
+      "tier": "DS1_top1000",
+      "has_logo": 0,
+      "keywords": [
+        "commons",
+        "creative",
+        "public",
+        "domain",
+        "knowledge"
+      ],
+      "ocr_text": "",
+      "keyword_url_match": 0.4,
+      "screenshot_path": "screenshots/legit_site_0166.png",
+      "failure_category": "No logo candidate detected (empty/SVG/CSS background)"
+    },
+    {
+      "site_id": "legit_site_0643",
+      "actual": "Legitimate",
+      "predicted": "Phishing",
+      "url": "https://alexa.com",
+      "domain": "alexa.com",
+      "tier": "DS2_5000_6000",
+      "has_logo": 0,
+      "keywords": [
+        "alexa",
+        "devices",
+        "echo",
+        "browser",
+        "topics"
+      ],
+      "ocr_text": "",
+      "keyword_url_match": 0.2,
+      "screenshot_path": "screenshots/legit_site_0643.png",
+      "failure_category": "No logo candidate detected (empty/SVG/CSS background)"
+    },
+    {
+      "site_id": "phish_site_4250",
+      "actual": "Phishing",
+      "predicted": "Legitimate",
+      "url": "https://fedexsv.com",
+      "domain": "fedexsv.com",
+      "tier": "phishing",
+      "has_logo": 0,
+      "keywords": [
+        "domain",
+        "default",
+        "server",
+        "test"
+      ],
+      "ocr_text": "",
+      "keyword_url_match": 0.0,
+      "screenshot_path": "screenshots/phish_site_4250.png",
+      "failure_category": "No logo candidate detected (empty/SVG/CSS background)"
+    },
+    {
+      "site_id": "legit_site_0490",
+      "actual": "Legitimate",
+      "predicted": "Phishing",
+      "url": "https://tplinkcloud.com",
+      "domain": "tplinkcloud.com",
+      "tier": "DS1_top1000",
+      "has_logo": 0,
+      "keywords": [
+        "cloud",
+        "app",
+        "camera",
+        "link",
+        "tpcamera"
+      ],
+      "ocr_text": "",
+      "keyword_url_match": 0.4,
+      "screenshot_path": "screenshots/legit_site_0490.png",
+      "failure_category": "No logo candidate detected (empty/SVG/CSS background)"
+    }
+  ]
+}
